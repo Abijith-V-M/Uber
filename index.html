@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ride with Uber | Request Rides 24/7</title>
+    
+    <!-- Icons (Lucide) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <nav class="navbar">
+        <div class="uber-container nav-container">
+            <!-- Left Side -->
+            <div class="nav-left">
+                <a href="#" class="logo">Uber</a>
+                <ul class="nav-links desktop-only">
+                    <li>
+                        <div class="nav-item">Ride <i data-lucide="chevron-down" class="icon-sm"></i></div>
+                    </li>
+                    <li><a href="#" class="nav-item">Drive</a></li>
+                    <li><a href="#" class="nav-item">Business</a></li>
+                    <li>
+                        <div class="nav-item">About <i data-lucide="chevron-down" class="icon-sm"></i></div>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Right Side -->
+            <div class="nav-right desktop-only">
+                <div class="nav-icon-item">
+                    <i data-lucide="globe" class="icon-sm"></i> EN
+                </div>
+                <div class="nav-item">Help</div>
+                <div class="nav-item">Log in</div>
+                <div class="nav-btn-white">Sign up</div>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <div class="mobile-menu-btn">
+                <button id="menu-btn">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu" class="mobile-menu">
+        <button id="close-menu-btn" class="close-btn">
+            <i data-lucide="x"></i>
+        </button>
+        <div class="mobile-nav-links">
+            <a href="#">Ride</a>
+            <a href="#">Drive</a>
+            <a href="#">Business</a>
+            <a href="#">About</a>
+        </div>
+        <div class="mobile-auth-buttons">
+            <button class="btn-block btn-black">Log in</button>
+            <button class="btn-block btn-light">Sign up</button>
+        </div>
+    </div>
+
+    <!-- ================= HERO SECTION ================= -->
+    <div class="hero-section">
+        <div class="hero-bg-image">
+            <img src="home-page.jpg" alt="Uber Rider">
+        </div>
+
+        <div class="uber-container hero-content-wrapper">
+            <div class="request-card">
+                <h1>Request a ride</h1>
+                
+                <div class="input-container">
+                    <!-- Location -->
+                    <div class="input-group">
+                        <i data-lucide="navigation" class="input-icon-filled"></i>
+                        <input type="text" placeholder="Enter location" value="Kochi, Kerala">
+                        <i data-lucide="arrow-right" class="input-arrow"></i>
+                    </div>
+
+                    <!-- Destination -->
+                    <div class="input-group">
+                        <div class="square-icon">■</div>
+                        <input type="text" placeholder="Enter destination">
+                    </div>
+
+                    <div class="connector-line"></div>
+                </div>
+
+                <button class="btn-block btn-black btn-lg">See prices</button>
+                <a href="#" class="schedule-link">Schedule for later</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= PROMO SECTION ================= -->
+    <section class="promo-section">
+        <div class="uber-container">
+            <div class="promo-card">
+                <div class="promo-text">
+                    <h2>Up to 50% off your first 5 Uber rides.</h2>
+                    <p>Valid within 15 days of signup. T&Cs apply.</p>
+                </div>
+                <button class="btn-black btn-rounded">Sign up to ride</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FEATURES SECTION ================= -->
+    <section class="features-section">
+        <div class="uber-container">
+            <!-- Feature Row -->
+            <div class="feature-row">
+                <div class="feature-image">
+                    <img src="uber-friend.jpg" alt="Ride with friends">
+                </div>
+                <div class="feature-text">
+                    <h2>Ride with friends seamlessly</h2>
+                    <p>Riding with friends just got easier: set up a group ride in the Uber app, invite your friends, and arrive at your destination. Friends who ride together save together.</p>
+                    <a href="#" class="link-underline">Learn more</a>
+                </div>
+            </div>
+
+            <!-- Features Grid -->
+            <h2 class="section-title">Use the Uber app to help you travel your way</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i data-lucide="car" class="feature-icon"></i>
+                    <h3>Ride options</h3>
+                    <p>There's more than one way to move with Uber, no matter where you are or where you're headed next.</p>
+                    <div class="card-link">
+                        <span>Search ride options</span> <i data-lucide="arrow-right" class="icon-sm"></i>
+                    </div>
+                </div>
+
+                <div class="feature-card">
+                    <i data-lucide="plane" class="feature-icon"></i>
+                    <h3>700+ airports</h3>
+                    <p>You can request a ride to and from most major airports. Schedule a ride to the airport for one less thing to worry about.</p>
+                    <div class="card-link">
+                        <span>Search airports</span> <i data-lucide="arrow-right" class="icon-sm"></i>
+                    </div>
+                </div>
+
+                <div class="feature-card">
+                    <i data-lucide="map-pin" class="feature-icon"></i>
+                    <h3>15,000+ cities</h3>
+                    <p>The app is available in thousands of cities worldwide, so you can request a ride even when you're far from home.</p>
+                    <div class="card-link">
+                        <span>Search cities</span> <i data-lucide="arrow-right" class="icon-sm"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= BUSINESS SECTION ================= -->
+    <section class="business-section">
+        <div class="uber-container">
+            <h2 class="section-title">Looking for business solutions?</h2>
+            <div class="business-grid">
+                <div class="business-card">
+                    <h3>Uber for Business</h3>
+                    <p>Get information about how companies leverage Uber for Business: business travel, courtesy rides, meal programs, and item delivery.</p>
+                    <button class="btn-black">Get started</button>
+                </div>
+                <div class="business-card">
+                    <h3>Check out our solutions</h3>
+                    <p>Explore how our platform can help your organization move people and things.</p>
+                    <button class="btn-light">Learn more</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= APP DOWNLOAD ================= -->
+    <section class="app-section">
+        <div class="uber-container">
+            <h2 class="section-title">Do more in the app</h2>
+            <div class="app-grid">
+                <div class="app-card">
+                    <div class="app-info">
+                        <div class="app-icon-box black">Uber</div>
+                        <div class="app-details">
+                            <div class="app-title">Download the Uber app</div>
+                            <div class="app-sub">Scan to download</div>
+                        </div>
+                    </div>
+                    <i data-lucide="arrow-right" class="arrow-light"></i>
+                </div>
+                <div class="app-card">
+                    <div class="app-info">
+                        <div class="app-icon-box white"><i data-lucide="user"></i></div>
+                        <div class="app-details">
+                            <div class="app-title">Sign up to ride</div>
+                            <div class="app-sub">Get the app</div>
+                        </div>
+                    </div>
+                    <i data-lucide="arrow-right" class="arrow-light"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="main-footer">
+        <div class="uber-container">
+            <div class="footer-logo">Uber</div>
+            <div class="footer-help">
+                <a href="#">Visit Help Center</a>
+            </div>
+
+            <div class="footer-links-grid">
+                <div class="footer-column">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About us</a></li>
+                        <li><a href="#">Our offerings</a></li>
+                        <li><a href="#">Newsroom</a></li>
+                        <li><a href="#">Investors</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Products</h4>
+                    <ul>
+                        <li><a href="#">Ride</a></li>
+                        <li><a href="#">Drive</a></li>
+                        <li><a href="#">Eat</a></li>
+                        <li><a href="#">Uber for Business</a></li>
+                        <li><a href="#">Uber Freight</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Global citizenship</h4>
+                    <ul>
+                        <li><a href="#">Safety</a></li>
+                        <li><a href="#">Diversity and Inclusion</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Travel</h4>
+                    <ul>
+                        <li><a href="#">Reserve</a></li>
+                        <li><a href="#">Airports</a></li>
+                        <li><a href="#">Cities</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-social">
+                <div class="social-icons">
+                    <a href="#"><i data-lucide="facebook"></i></a>
+                    <a href="#"><i data-lucide="twitter"></i></a>
+                    <a href="#"><i data-lucide="youtube"></i></a>
+                    <a href="#"><i data-lucide="linkedin"></i></a>
+                    <a href="#"><i data-lucide="instagram"></i></a>
+                </div>
+                <div class="footer-utils">
+                    <div class="util-item"><i data-lucide="globe" class="icon-sm"></i> English</div>
+                    <div class="util-item"><i data-lucide="map-pin" class="icon-sm"></i> Kochi</div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="copyright">&copy; 2025 Uber Technologies Inc.</div>
+                <div class="legal-links">
+                    <a href="#">Privacy</a>
+                    <a href="#">Accessibility</a>
+                    <a href="#">Terms</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ================= JAVASCRIPT ================= -->
+    <script src="script.js"></script>
+</body>
+</html>
